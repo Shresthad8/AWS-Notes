@@ -1,0 +1,42 @@
+Cloud Practitioner Certificate
+
+## 1. The Core Fundamentals
+Before touching services, you must understand how AWS is physically organized:
+* **Regions:** Physical locations around the world (e.g., `us-east-1`). They are geographically isolated to provide fault tolerance.
+* **Availability Zones (AZs):** One or more discrete data centers within a Region. They have redundant power and networking. *Pro tip: Always design for "Multi-AZ" to ensure high availability.*
+* **Edge Locations:** Data centers used by **CloudFront** (CDN) to deliver content to users with low latency.
+
+## 2. The Shared Responsibility Model
+This is a guaranteed exam topic. Think of it as a legal contract:
+* **AWS is responsible for security OF the cloud:** Physical security of data centers, hardware, software (hypervisors), and networking.
+* **You are responsible for security IN the cloud:** Your data, identity management (IAM), operating system patches (for EC2), and network configurations (Security Groups).
+
+## 3. Must-Know "Big Four" Services
+| Category | Key Service | What it does |
+| :--- | :--- | :--- |
+| **Compute** | **EC2** | Virtual servers. Since you know Assembly/C, think of this as your raw virtual hardware. |
+| **Storage** | **S3** | Object storage (buckets). Great for images, videos, and static websites. |
+| **Database** | **RDS / DynamoDB** | RDS is for SQL (Relational); DynamoDB is NoSQL (Key-Value). |
+| **Networking**| **VPC** | Your private slice of the AWS cloud. You define the IP range and subnets. |
+
+## 4. Security & Identity
+* **IAM (Identity & Access Management):** The "bouncer" of AWS.
+    * **Users:** Specific people.
+    * **Groups:** Collections of users with the same permissions.
+    * **Roles:** Temporary permissions for services (e.g., giving an EC2 instance permission to access an S3 bucket).
+    * **Principle of Least Privilege:** Never give more access than absolutely necessary.
+* **Root User:** The "God Mode" account created with your email. **Rule #1:** Enable Multi-Factor Authentication (MFA) immediately and stop using it for daily tasks.
+
+## 5. Cloud Economics
+* **Pay-as-you-go:** Only pay for what you use. No upfront costs (usually).
+* **Total Cost of Ownership (TCO):** A comparison of running things on-premises vs. in the cloud.
+* **AWS Organizations:** Allows you to manage multiple accounts and get **Consolidated Billing** (volume discounts).
+
+---
+
+### Recommended Action Plan
+1.  **Free Tier:** AWS has a very generous [Free Tier](https://aws.amazon.com/free/). Create an account to get hands-on experience with EC2 and S3.
+2.  **AWS Cloud Quest:** It's a role-playing game by AWS that teaches you services by solving "city" problems. Since you're a CS student, you might find this more engaging than whitepapers.
+3.  **Whitepapers:** Read the *Overview of Amazon Web Services* and *How AWS Pricing Works*.
+
+Would you like me to find some practice questions based on a specific domain, like Security or Billing?
