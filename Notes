@@ -39,4 +39,11 @@ This is a guaranteed exam topic. Think of it as a legal contract:
 2.  **AWS Cloud Quest:** It's a role-playing game by AWS that teaches you services by solving "city" problems. Since you're a CS student, you might find this more engaging than whitepapers.
 3.  **Whitepapers:** Read the *Overview of Amazon Web Services* and *How AWS Pricing Works*.
 
-Would you like me to find some practice questions based on a specific domain, like Security or Billing?
+
+## 3. Must-Know "Big Four" Services
+| Category | Key Service | What it does |
+| :--- | :--- | :--- |
+| **Compute** | **EC2** | Virtual servers. Since you know Assembly/C, think of this as your raw virtual hardware. |
+| **Storage** | **S3** | Object storage (buckets). Great for images, videos, and static websites. |
+| **Database** | **RDS / DynamoDB** | RDS is for SQL (Relational); DynamoDB is NoSQL (Key-Value). |
+| **Networking**| **VPC** | Your private slice of the AWS cloud. You define the IP range and subnets. |
